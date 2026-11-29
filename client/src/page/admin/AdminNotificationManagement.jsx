@@ -106,7 +106,6 @@ const AdminNotificationManagement = () => {
   return (
     <>
       <div id="notification">
-        <div id="notificationHeader">공지사항관리</div>
         <div id="notificationCenter">
           {/* 테이블 css 바꾸기 */}
           <div className="notificationTableBox">

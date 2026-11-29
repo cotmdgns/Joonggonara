@@ -211,7 +211,6 @@ const AdminCategoryManagement = () => {
   return (
     <>
       <div id="categoryBody">
-        <div id="categoryH1">카테고리 관리하기</div>
         {/* ---------------- 모달창 영역 ---------------- */}
         {modalState && (
           <AdminCategoryModal
