@@ -176,8 +176,8 @@ const JogoProduct = () => {
       <div id="searchBox">
         <div id="searchBoxLeft">
           <div id="searchBoxLeftDiv">
-            <div id="leftH3">상풍명</div>
-            <div id="leftInput"><input value={state.search} onChange={(e)=>{
+            <div id="leftH3">상품명</div>
+            <div id="leftInput"><input value={state.search == "" ? pageStr : state.search} onChange={(e)=>{
               dispatch({type:"search" , payload : e.target.value})
             }}></input></div>
           </div>
