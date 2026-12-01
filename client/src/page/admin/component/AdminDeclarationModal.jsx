@@ -3,6 +3,7 @@ import "../css/AdminDeclarationManagement.scss"
 
 const AdminDeclarationModal = ({adminModalClose,singoCreateButton,state,dispatch,gotoLink}) =>{
     console.log(state.detailData)
+    console.log(state.detailData.userDeclarationTextComment)
     return (
         <>
             <div id="declarationModal">
@@ -103,15 +104,26 @@ const AdminDeclarationModal = ({adminModalClose,singoCreateButton,state,dispatch
                                 </div>
                                 <div id="infoBox">
                                     <div id="infoBoxH1">처리 의견</div>
-                                    <textarea onChange={(e)=>{
-                                        dispatch({type:"textState" , payload : e.target.value})
-                                    }}></textarea>
+                                    {state.detailData.userDeclarationA.userDeclarationTextComment != null ? 
+                                        <div>{state.detailData.userDeclarationA.userDeclarationTextComment}</div>
+                                    :
+                                        <textarea onChange={(e)=>{s
+                                            dispatch({type:"textState" , payload : e.target.value})
+                                        }}></textarea>
+                                    }
+
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div id="declarationModalFooter">
-                        <div id="button" onClick={()=>{singoCreateButton(state.detailData.userDeclarationA)}}>처리완료</div>
+                        {(state.detailData.userDeclarationA.userDeclarationBoo === "처리완료" || 
+                        state.detailData.userDeclarationA.userDeclarationBoo === "반려") ? 
+                        <div id="buttonTrue">처리완료</div>
+                        : 
+                        <div id="button" onClick={()=>{singoCreateButton(state.detailData.userDeclarationA)}}>처리하기</div>
+                    }
+
                         <div id="button" onClick={adminModalClose}>창 닫기</div>
                     </div>
                 </div>
