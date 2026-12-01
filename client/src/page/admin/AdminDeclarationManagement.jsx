@@ -32,8 +32,11 @@ const AdminDeclarationManagement = () => {
       searchUserId: state.searchUseId,
       searchOption: state.searchOption == "" ? "all" : state.searchOption,
     };
-    console.log(data);
+
     const result = await selectDeclarationAPI(data);
+
+        console.log(result.data);
+
     dispatch({ type: "declarationList", payload: result.data.declarationDTO });
     dispatch({ type: "declarationPaging", payload: result.data.pageMake });
   };

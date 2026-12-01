@@ -148,6 +148,8 @@ const JogoProductDetail = () => {
     }
   };
 
+  console.log(state.noticeDetilData)
+
   // 신고하기 [ 정상작동 함 ]
   const singoButton = async () => {
     let arr = "";
@@ -162,7 +164,7 @@ const JogoProductDetail = () => {
       userCode: sessionStorage.getItem("userCode"),
       noticeUserCode: state.noticeDetilData.userCode,
       noticeCode: state.noticeDetilData.jgnoticeCode,
-      noticeText: state.noticeDetilData.jgnoticeText,
+      noticeText: state.noticeDetilData.jgnoticeTitle,
     };
     if (state.checkList <= 0) {
       alert("최소 하나 이상 체크해주세요.");

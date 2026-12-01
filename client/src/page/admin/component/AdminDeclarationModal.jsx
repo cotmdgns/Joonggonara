@@ -2,7 +2,7 @@ import "../css/AdminDeclarationManagement.scss"
 
 
 const AdminDeclarationModal = ({adminModalClose,singoCreateButton,state,dispatch,gotoLink}) =>{
-
+    console.log(state.detailData)
     return (
         <>
             <div id="declarationModal">

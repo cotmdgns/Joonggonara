@@ -93,7 +93,7 @@ const Alram = () => {
                 <div id="alramPaging1">
                   <div id="alramPagingImg">
                     <img
-                      src={`http://localhost:8080/notice/${data.alramList.alramTitleCode}/${data.alramImg}`}
+                      src={data.alramImg}
                       id="noticeImg"
                     />
                   </div>
