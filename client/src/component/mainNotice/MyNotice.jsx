@@ -24,7 +24,7 @@ const MyNotice = ({ list, gotoDetailProduct }) => {
         }}
       >
         <img
-          src={`http://localhost:8080/notice/${list.jgnoticeCode}/${list.firstImgName}`}
+          src={list.firstImgName}
           id="mainNoticeImg"
         />
         <>

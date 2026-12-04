@@ -353,9 +353,7 @@ const JogoProductDetail = () => {
             sessionStorage.getItem("userCode") ? (
               <>
                 <div id="buttonInsert">본인상품</div>
-                <div id="buttonDelete" onClick={deleteProduct}>
-                  상품삭제
-                </div>
+                <div id="buttonInsert">판매완료</div>
               </>
             ) : state.noticeDetilData.jgnoticeSaleBoo ? (
               <>
